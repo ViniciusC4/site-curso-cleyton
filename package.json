@@ -1,5 +1,5 @@
 {
-  "homepage": "https://viniciusc4.github.io/dr-inverter-site",
+  "homepage": "https://viniciusc4.github.io/site-curso-cleyton",
   "name": "dr-inverter-site",
   "version": "0.1.0",
   "private": true,
@@ -38,5 +38,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
