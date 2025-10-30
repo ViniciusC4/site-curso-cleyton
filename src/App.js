@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react'
 import logo from './assets/logo.jpg'
+import mentorPhoto from './assets/mentorPhoto.jpeg'
 import './App.css'
+
 
 // Componente Button simples
 const Button = ({ children, onClick, className = "", ...props }) => {
@@ -107,8 +109,8 @@ function App() {
 
   const handleWhatsAppClick = () => {
     // Substitua pelo seu link real do WhatsApp
-    window.open('https://chat.whatsapp.com/CroogB9ZEj6LMH75y2UBfl?mode=ems_wa_t', '_blank')
-    alert('🎉 Parabéns! Em breve você será redirecionado para o WhatsApp.')
+    window.open('https://pay.hotmart.com/N102376798O', '_blank')
+    alert('🎉 Parabéns! Você será redirecionado para a página de pagamento seguro.')
   }
 
   return (
@@ -123,15 +125,15 @@ function App() {
             </div>
 
             <h1 className="hero-title">
-              <span className="gradient-text"> Junte-se ao Grupo Exclusivo de Eletrônica Do Dr. Inverter</span>
+              <span className="gradient-text"> O ÚNICO CURSO COMPLETO de Reparo e Análise de Placas Eletrônicas Inverter</span>
             </h1>
-            <h1 className="hero-subtitle">Aprenda, troque experiências e receba materiais diretamente de um especialista antes de qualquer lançamento oficial!</h1>
+            <h1 className="hero-subtitle">Domine a eletrônica Inverter do zero ao avançado e se torne um técnico de alta performance e lucratividade. Vagas limitadas!</h1>
 
             <Button
               onClick={handleWhatsAppClick}
               className="btn-primary btn-pulse"
             >
-              👉 Quero Entrar no Grupo Agora!
+              👉 QUERO GARANTIR MINHA VAGA NO CURSO!
             </Button>
           </div>
         </div>
@@ -141,7 +143,7 @@ function App() {
       <section className="urgency-section">
         <div className="container">
           <h2 className="section-title white">
-            ⏰ Entre agora - vagas limitadas no grupo
+            ⏰ VAGAS LIMITADAS! GARANTA A SUA
 
           </h2>
 
@@ -165,7 +167,7 @@ function App() {
           </div>
 
           <p className="urgency-text">
-            Quem entrar primeiro terá acesso prioritário às lives e materiais exclusivos antes de todo mundo.
+            O preço promocional e os bônus exclusivos acabam em:
           </p>
         </div>
       </section>
@@ -174,46 +176,46 @@ function App() {
       <section className="benefits-section">
         <div className="container">
           <h2 className="section-title white">
-            Você Vai Encontrar No Grupo ↓
+            O Que Você Vai Aprender No Curso:
           </h2>
 
           <div className="benefits-grid">
 
             <div className="benefit-card">
               <TargetIcon />
-              <h3>Oportunidade antecipada</h3>
-              <p>Quem estiver no grupo será avisado primeiro quando o curso completo abrir, garantindo prioridade de inscrição e acesso a bônus exclusivos antes de qualquer lançamento oficial.</p>
+              <h3>Diagnóstico Rápido e Preciso</h3>
+              <p>Aprenda a identificar falhas em minutos, usando apenas multímetro e osciloscópio, economizando tempo e garantindo o serviço.</p>
             </div>
 
             <div className="benefit-card">
               <WrenchIcon />
-              <h3>Acesso direto ao especialista</h3>
-              <p>Tire dúvidas, peça orientações e receba feedback diretamente do professor Cleyton Henrique, especialista com mais de 15 anos de experiência em eletrônica inverter.</p>
+              <h3>Reparo em Fontes Chaveadas e Placas Inverter</h3>
+              <p>Domine as técnicas de reparo em fontes, circuitos de potência (IGBTs/MOSFETs) e microcontroladores, resolvendo 99% dos defeitos.</p>
             </div>
 
             <div className="benefit-card">
               <SearchIcon />
-              <h3>Materiais exclusivos</h3>
-              <p>PDFs, amostras, vídeos e exercícios enviados no grupo, preparados para que você aprenda na prática, economizando tempo e erros comuns de iniciantes.</p>
+              <h3>Análise de Esquemas e Componentes</h3>
+              <p>Entenda o funcionamento de cada componente (capacitores, resistores, diodos, etc.) e saiba ler e interpretar qualquer esquema elétrico.</p>
             </div>
 
             <div className="benefit-card">
               <DollarIcon />
-              <h3>Notificações de lives e eventos</h3>
-              <p>Receba alertas instantâneos sobre lives, workshops e novas aulas, garantindo que você participe de tudo em primeira mão e não perca nenhum conteúdo importante.</p>
+              <h3>Aulas Práticas e Foco na Lucratividade</h3>
+              <p>Conteúdo 100% prático, focado em reparos reais. Aprenda a cobrar o preço justo e a aumentar sua margem de lucro em cada serviço.</p>
             </div>
 
             <div className="benefit-card">
               <SmartphoneIcon />
-              <h3>Ferramentas básicas que todo técnico precisa ter</h3>
-              <p>LLista completa de equipamentos essenciais para começar, com dicas de uso e recomendações do especialista para acelerar seu aprendizado e prática.</p>
+              <h3>Suporte Contínuo e Comunidade Exclusiva</h3>
+              <p>Tenha acesso direto ao professor e a uma comunidade de alunos para tirar dúvidas e trocar experiências, mesmo após o término do curso.</p>
             </div>
 
 
             <div className="benefit-card">
               <CheckIcon />
-              <h3>Comunidade ativa</h3>
-              <p>Troque experiências, tire dúvidas e compartilhe conquistas com outros alunos e profissionais, aumentando sua confiança e conhecimento na prática diária.</p>
+              <h3>Bônus Exclusivos de Lançamento</h3>
+              <p>Garanta dois anos de acesso ilimitado ao curso e todo o material extra sem custo adicional.</p>
             </div>
           </div>
 
@@ -223,7 +225,7 @@ function App() {
               onClick={handleWhatsAppClick}
               className="btn-secondary"
             >
-              👉 Quero Garantir Minha Vaga no Grupo!
+              👉 QUERO ME INSCREVER NO CURSO AGORA!
             </Button>
           </div>
         </div>
@@ -233,16 +235,17 @@ function App() {
       <section className="authority-section">
         <div className="container">
           <h2 className="section-title white">
-            Quem É Seu Mentor
+            Seu Professor e Mentor
           </h2>
 
           <div className="authority-content">
             <div className="authority-card">
+              <img src={mentorPhoto} alt="Cleyton Henrique, o Dr. Inverter" className="mentor-photo" />
               <AwardIcon />
-              <h3><em>Cleyton Henrique (POSSO COLOCAR UMA FOTO SUA AQUI, BEM BONITÃO)</em></h3>
+              <h3><em>Cleyton Henrique, o Dr. Inverter</em></h3>
               <p>
-                Especialista com mais de 15 anos de experiência em eletrônica de placas inverter.
-                Ele estará no grupo compartilhando materiais, tirando dúvidas e fazendo lives exclusivas.
+                Especialista em eletrônica de placas inverter.
+                Com muitos anos de experiência, Cleyton Henrique consertou realizou análises inúmeras placas. Ele será seu guia nessa jornada, rumo a uma nova profissão!
               </p>
               <div className="stats-grid">
                 <div className="stat-item">
@@ -264,35 +267,32 @@ function App() {
       </section>
 
 
-
-      
-
       {/* Call-to-Action Final */}
       <section className="cta-section">
         <div className="container">
           <h2 className="cta-title">
-            Sua Nova Carreira Começa Agora!
+            Transforme Sua Carreira e Sua Renda!
           </h2>
 
           <p className="cta-text">
-            Não deixe mais um dia passar sem dar o primeiro passo rumo à sua independência financeira.
-            Junte-se a centenas de pessoas que já transformaram suas vidas com a eletrônica.
+            Chega de perder serviço por não saber diagnosticar. Invista em você e se torne a referência em placas eletrônicas na sua região.
           </p>
 
           <div className="social-proof">
 
-            <div className="social-proof-number"><strong>NÃO PERCA,</strong> entre no grupo e comece a aprender hoje mesmo, recebendo conteúdos e dicas antes de todo mundo.</div>
+            <div className="social-proof-number"><strong>Por apenas 12x de R$ 123,80 ou</strong> <span style={{ fontSize: '20px' }}> R$ 1.197,00 à vista. </span>
+            </div>
           </div>
 
           <Button
             onClick={handleWhatsAppClick}
             className="btn-final btn-bounce"
           >
-            👉 Entrar no Grupo Agora!
+            👉 GARANTIR MINHA VAGA E ACESSAR OS BÔNUS!
           </Button>
 
           <p className="guarantees">
-            ✅ 100% Gratuito | ✅ Professor prático e confiável | ✅ Resultados Garantidos
+            ✅ Acesso Imediato | ✅ Certificado de Conclusão | ✅ 7 Dias de Garantia Incondicional
           </p>
         </div>
       </section>
@@ -313,7 +313,7 @@ function App() {
           onClick={handleWhatsAppClick}
           className="btn-mobile btn-pulse"
         >
-          💬 Entrar no WhatsApp Agora!
+          QUERO GARANTIR MINHA VAGA!
         </Button>
       </div>
     </div>

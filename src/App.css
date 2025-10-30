@@ -91,10 +91,11 @@ html {
 }
 
 .logo {
-  width: 20rem;
-  height: 20rem;
-  margin: 0 auto 1.5rem;
-  border-radius: 3%;
+  width: 90%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin-top: 15px;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
 }
 
@@ -135,6 +136,7 @@ html {
   cursor: pointer;
   transition: all 0.3s ease;
   font-size: 1rem;
+  margin-bottom: 15px;
 }
 
 .btn-primary {
@@ -632,3 +634,22 @@ html {
     min-width: auto;
   }
 }
+
+/* Estilo para a imagem do Mentor na seção de Autoridade */
+.mentor-photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 1.5rem;
+  border: 5px solid var(--orange-400);
+  box-shadow: 0 0 0 10px rgba(255, 165, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .mentor-photo {
+    width: 200px;
+    height: 200px;
+  }
+}
+
