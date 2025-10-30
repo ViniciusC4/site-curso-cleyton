@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/site-curso-cleyton/static/css/main.eebaad6c.css",
+    "main.js": "/site-curso-cleyton/static/js/main.024e0411.js",
+    "static/js/453.932b29a3.chunk.js": "/site-curso-cleyton/static/js/453.932b29a3.chunk.js",
+    "static/media/logo.jpg": "/site-curso-cleyton/static/media/logo.bfc72949eb2c543c6b79.jpg",
+    "static/media/mentorPhoto.jpeg": "/site-curso-cleyton/static/media/mentorPhoto.b90c1b551dfdd4b21a75.jpeg",
+    "index.html": "/site-curso-cleyton/index.html",
+    "main.eebaad6c.css.map": "/site-curso-cleyton/static/css/main.eebaad6c.css.map",
+    "main.024e0411.js.map": "/site-curso-cleyton/static/js/main.024e0411.js.map",
+    "453.932b29a3.chunk.js.map": "/site-curso-cleyton/static/js/453.932b29a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eebaad6c.css",
+    "static/js/main.024e0411.js"
+  ]
+}
